@@ -13,7 +13,7 @@ window.SITE = {
 
   bio: [
     "I use AI to build apps, websites and content. I plan, prompt, build and ship real products with tools like Claude Code, Google AI Studio and Lovable — quickly and to a high standard.",
-    "My work so far: PassGo, an AI travel and visa assistant with live data and Google sign-in; this interactive Mac-style portfolio on its own domain; and Money & Business Tips, an Instagram channel of short videos I script with Claude and produce with Google Flow.",
+    "My work so far: PassGo, an AI travel and visa assistant with live data and Google sign-in; Talkbridge, a live speech interpreter for 278 languages; this interactive Mac-style portfolio on its own domain; and Money & Business Tips, an Instagram channel of short videos I script with Claude and produce with Google Flow.",
     "I hold a Prompt Engineering certificate from the 1 Million Prompters initiative (Dubai Future Foundation), and I'm training as a Certified AI Developer Professional (CAIDP) at the London International Studies & Research Centre in Dubai.",
     "**Learn by building. Ship, then improve.**"
   ],
@@ -164,6 +164,13 @@ window.SITE = {
       description: "A travel web app that tells you which countries you can visit with your passport, with real visa data, an AI travel assistant, live exchange rates and Google sign-in. Built with React and Firebase using AI-assisted development.",
       tags: ["React", "Firebase", "AI (Gemini)", "APIs", "Vercel"],
       url: "https://passgo-tau.vercel.app"
+    },
+    {
+      title: "Talkbridge — live travel interpreter",
+      description: "A phone app that interprets a spoken conversation between two people in 278 languages, including 69 African languages such as Luganda, Acholi, Swahili and Yoruba. Each person speaks into their own side, and the translation appears as large live captions and is read aloud. A face-to-face mode flips the screen for the person across the table. It runs entirely in the browser and installs like an app.",
+      tags: ["JavaScript", "Web Speech API", "Translation API", "PWA", "Vercel"],
+      url: "https://talkbridge-psi.vercel.app",
+      urlLabel: "Try it (use your phone)"
     },
     {
       title: "Elite Fitness Club — gym website",
