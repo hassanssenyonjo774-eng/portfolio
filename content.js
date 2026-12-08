@@ -9,10 +9,10 @@ window.SITE = {
   menuName: "hassan",            // small name in the top-left menu bar
 
   headline: "Hi, I'm Hassan Ssenyonjo.",
-  tagline: "AI App Builder · Prompt Engineer · AI Video Creator",
+  tagline: "AI Website & Content Creator",
 
   bio: [
-    "I use AI to build apps, websites and content. I plan, prompt, build and ship real products with tools like Claude Code, Google AI Studio and Lovable — quickly and to a high standard.",
+    "I use AI to create websites, videos and images. I plan the idea, write the prompts, and ship the finished result with tools like Claude Code, Google AI Studio, Lovable and Google Flow — quickly and to a high standard.",
     "My work so far: PassGo, an AI travel and visa assistant with live data and Google sign-in; Talkbridge, a live speech interpreter for 278 languages; this interactive Mac-style portfolio on its own domain; and Money & Business Tips, an Instagram channel of short videos I script with Claude and produce with Google Flow.",
     "I hold a Prompt Engineering certificate from the 1 Million Prompters initiative (Dubai Future Foundation), and I'm training as a Certified AI Developer Professional (CAIDP) at the London International Studies & Research Centre in Dubai.",
     "**Learn by building. Ship, then improve.**"
@@ -47,12 +47,12 @@ window.SITE = {
   skills: [
     { group: "AI foundations", items: ["LLMs & generative AI", "Prompt engineering", "ChatGPT", "Claude", "Gemini"] },
     { group: "AI-assisted coding", items: ["Claude Code", "Google AI Studio"] },
-    { group: "AI app builders", items: ["Lovable", "Bolt.new", "v0 by Vercel", "Replit Agent", "Base44", "GitHub Spark"] },
-    { group: "Building & shipping apps", items: ["MVP planning & PRDs", "Prompt-to-app", "SaaS landing pages & portfolios", "Testing & deployment"] },
+    { group: "AI website builders", items: ["Lovable", "Bolt.new", "v0 by Vercel", "Replit Agent", "Base44", "GitHub Spark"] },
+    { group: "Building & shipping websites", items: ["Project planning", "Prompt-to-website", "SaaS landing pages & portfolios", "Testing & deployment"] },
     { group: "AI model platforms", items: ["Azure AI Foundry", "OpenAI", "Mistral", "Model deployment", "AI agent blueprints"] },
     { group: "Creative & media AI", items: ["Google Flow", "Gemini", "Vertex AI", "AI image", "AI audio", "AI video", "Short-form video scripting"] },
     { group: "Backends, auth & payments", items: ["Firebase", "Supabase", "Stripe", "Clerk"] },
-    { group: "Web development", items: ["HTML, CSS & JavaScript", "React", "Git & GitHub", "Vercel", "Custom domains, DNS & HTTPS"] }
+    { group: "Web development", items: ["HTML basics", "Git & GitHub", "Vercel", "Custom domains, DNS & HTTPS"] }
   ],
 
   // Contact — shown in the résumé (Recruiter mode)
